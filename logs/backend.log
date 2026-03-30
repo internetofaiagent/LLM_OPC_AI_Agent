@@ -1,0 +1,223 @@
+None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+INFO:__main__:✅ Payment Agent A2A服务可用: http://localhost:5005
+INFO:__main__:✅ Amazon Agent A2A服务可用: http://localhost:5012
+INFO:__main__:✅ User Agent A2A服务可用: http://localhost:5011
+🔧 设置MODELSCOPE_SDK_TOKEN环境变量
+🔧 设置FEWSATS_API_KEY环境变量
+✅ qwen-agent导入成功
+✅ 所有Agent模块导入成功
+
+================================================================================
+🚀 固定工作流购物助手服务启动序列 (纯A2A架构)
+================================================================================
+🤖 第一步：启动所有Agent服务器...
+🤖 开始逐个启动Agent服务器...
+
+📍 [1/3] 启动 user_agent...
+🔧 为 user_agent 设置UTF-8编码环境
+🚀 启动 user_agent 服务器...
+   📁 工作目录: /Users/zhihuili/Desktop/codes/Internet-of-LLM-AI-Agents
+   📄 脚本路径: /Users/zhihuili/Desktop/codes/Internet-of-LLM-AI-Agents/AgentCore/Society/user_agent_a2a.py
+   🌐 端口: 5011
+   🔧 环境变量: AMAZON_A2A_PORT=5011
+✅ user_agent 服务器启动成功 (PID: 93000)
+✅ user_agent 启动成功，等待稳定...
+⏳ 等待 5 秒后启动下一个Agent...
+[user_agent] ❌ None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[user_agent] 🧠 [AmazonServer] Initializing the core AI model...
+[user_agent] ✅ [AmazonServer] AI model is ready.
+[user_agent] ✅ [AmazonA2AServer] Server fully initialized and ready.
+[user_agent] 
+[user_agent] ============================================================
+[user_agent] 🚀 Starting Amazon Autonomous Purchase A2A Server...
+[user_agent] 👂 Listening on http://localhost:5011
+[user_agent] ============================================================
+[user_agent] 
+[user_agent] Starting A2A server on http://0.0.0.0:5011/a2a
+[user_agent] Google A2A compatibility: Enabled
+[user_agent] * Serving Flask app 'python_a2a.server.http'
+[user_agent] * Debug mode: off
+[user_agent] ❌ INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+[user_agent] ❌ * Running on all addresses (0.0.0.0)
+[user_agent] ❌ * Running on http://127.0.0.1:5011
+[user_agent] ❌ * Running on http://192.168.0.186:5011
+[user_agent] ❌ INFO:werkzeug:[33mPress CTRL+C to quit[0m
+
+📍 [2/3] 启动 payment_agent...
+🔧 为 payment_agent 设置UTF-8编码环境
+🚀 启动 payment_agent 服务器...
+   📁 工作目录: /Users/zhihuili/Desktop/codes/Internet-of-LLM-AI-Agents
+   📄 脚本路径: /Users/zhihuili/Desktop/codes/Internet-of-LLM-AI-Agents/AgentCore/Society/payment.py
+   🌐 端口: 5005
+   🔧 环境变量: ALIPAY_A2A_PORT=5005
+✅ payment_agent 服务器启动成功 (PID: 93007)
+✅ payment_agent 启动成功，等待稳定...
+⏳ 等待 5 秒后启动下一个Agent...
+[payment_agent] ❌ None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[payment_agent] ✅ [AlipayA2AServer] Server initialized and ready.
+[payment_agent] 
+[payment_agent] ============================================================
+[payment_agent] 🚀 Starting Alipay Payment A2A Server...
+[payment_agent] 👂 Listening on http://localhost:5005
+[payment_agent] ============================================================
+[payment_agent] 
+[payment_agent] Starting A2A server on http://0.0.0.0:5005/a2a
+[payment_agent] Google A2A compatibility: Enabled
+[payment_agent] * Serving Flask app 'python_a2a.server.http'
+[payment_agent] * Debug mode: off
+[payment_agent] 2026-01-14 17:53:55,245 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+[payment_agent] * Running on all addresses (0.0.0.0)
+[payment_agent] * Running on http://127.0.0.1:5005
+[payment_agent] * Running on http://192.168.0.186:5005
+[payment_agent] 2026-01-14 17:53:55,245 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+
+📍 [3/3] 启动 amazon_agent...
+🔧 为 amazon_agent 设置UTF-8编码环境
+🚀 启动 amazon_agent 服务器...
+   📁 工作目录: /Users/zhihuili/Desktop/codes/Internet-of-LLM-AI-Agents
+   📄 脚本路径: /Users/zhihuili/Desktop/codes/Internet-of-LLM-AI-Agents/AgentCore/Society/a2a amazon agent.py
+   🌐 端口: 5012
+   🔧 环境变量: AMAZON_SHOPPING_A2A_PORT=5012
+✅ amazon_agent 服务器启动成功 (PID: 93010)
+✅ amazon_agent 启动成功，等待稳定...
+
+📊 启动结果总览:
+   user_agent: ✅ 成功
+   payment_agent: ✅ 成功
+   amazon_agent: ✅ 成功
+   user_agent: ✅ 成功
+   payment_agent: ✅ 成功
+   amazon_agent: ✅ 成功
+
+⏳ 第二步：等待Agent服务器就绪...
+
+⏳ 等待Agent服务器完全启动...
+
+🔍 第 1 次检查Agent状态...
+✅ user_agent 服务器就绪
+✅ payment_agent 服务器就绪
+⏳ amazon_agent 尚未就绪...
+⏳ 等待 8 秒后重新检查...
+[amazon_agent] ❌ None of PyTorch, TensorFlow >= 2.0, or Flax have been found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+[amazon_agent] ❌ 2026-01-14 17:54:01,426 - mcp_manager.py - 141 - INFO - Initializing MCP tools from mcp servers: ['amazon', 'fewsats']
+[amazon_agent] ❌ INFO:qwen_agent_logger:Initializing MCP tools from mcp servers: ['amazon', 'fewsats']
+[amazon_agent] ❌ 2026-01-14 17:54:01,437 - mcp_manager.py - 370 - INFO - Initializing a MCP stdio_client, if this takes forever, please check the config of this mcp server: amazon
+[amazon_agent] ❌ INFO:qwen_agent_logger:Initializing a MCP stdio_client, if this takes forever, please check the config of this mcp server: amazon
+[amazon_agent] ❌ Processing request of type ListToolsRequest
+[amazon_agent] ❌ Processing request of type ListResourcesRequest
+[amazon_agent] ❌ 2026-01-14 17:54:01,841 - mcp_manager.py - 370 - INFO - Initializing a MCP stdio_client, if this takes forever, please check the config of this mcp server: fewsats
+[amazon_agent] ❌ INFO:qwen_agent_logger:Initializing a MCP stdio_client, if this takes forever, please check the config of this mcp server: fewsats
+[amazon_agent] ❌ Processing request of type ListToolsRequest
+[amazon_agent] ❌ Processing request of type ListResourcesRequest
+[amazon_agent] ✅ qwen-agent导入成功
+[amazon_agent] 🔄 开始初始化...
+[amazon_agent] 🔄 初始化qwen-agent MCP工具...
+[amazon_agent] 📊 环境变量状态:
+[amazon_agent] MODELSCOPE_SDK_TOKEN: 已设置
+[amazon_agent] FEWSATS_API_KEY: 已设置
+[amazon_agent] 🔧 开始分步初始化MCP服务...
+[amazon_agent] 📝 尝试Amazon + Fewsats MCP配置...
+[amazon_agent] ✅ Amazon + Fewsats MCP工具初始化成功
+[amazon_agent] ✅ Amazon购物Agent初始化完成
+[amazon_agent] 🎯 Amazon购物Agent初始化完成 (用户: default_user, 会话: None)
+[amazon_agent] ✅ [AmazonShoppingA2AAgent] A2A服务器完全初始化完成
+[amazon_agent] 
+[amazon_agent] ================================================================================
+[amazon_agent] 🚀 启动Amazon Shopping Agent Qwen3 (A2A协议)
+[amazon_agent] 👂 监听地址: http://localhost:5012
+[amazon_agent] 🛒 功能特性:
+[amazon_agent] - 基于Qwen3模型的智能购物助手
+[amazon_agent] - 完整的MCP工具集成 (Amazon + Fewsats)
+[amazon_agent] - 一键购买功能 (URL → 支付完成)
+[amazon_agent] - 多轮对话历史管理
+[amazon_agent] - 完全兼容A2A协议
+[amazon_agent] ================================================================================
+[amazon_agent] 
+[amazon_agent] Starting A2A server on http://0.0.0.0:5012/a2a
+[amazon_agent] Google A2A compatibility: Enabled
+[amazon_agent] * Serving Flask app 'python_a2a.server.http'
+[amazon_agent] * Debug mode: off
+[amazon_agent] ❌ INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+[amazon_agent] ❌ * Running on all addresses (0.0.0.0)
+[amazon_agent] ❌ * Running on http://127.0.0.1:5012
+[amazon_agent] ❌ * Running on http://192.168.0.186:5012
+[amazon_agent] ❌ INFO:werkzeug:[33mPress CTRL+C to quit[0m
+
+🔍 第 2 次检查Agent状态...
+✅ user_agent 已就绪
+✅ payment_agent 已就绪
+✅ amazon_agent 服务器就绪INFO:__main__:✅ Payment Agent A2A服务可用: http://localhost:5005
+INFO:__main__:✅ User Agent A2A服务可用: http://localhost:5011
+INFO:__main__:✅ Amazon Agent A2A服务可用: http://localhost:5012
+INFO:__main__:🚀 启动Flask Web服务器...
+
+
+🎉 所有Agent服务器已就绪！
+🎉 所有Agent服务器已就绪！
+
+🔄 第三步：更新A2A配置...
+[user_agent] ❌ INFO:werkzeug:127.0.0.1 - - [14/Jan/2026 17:54:07] "GET /.well-known/agent.json HTTP/1.1" 200 -
+[payment_agent] 2026-01-14 17:54:07,486 - werkzeug - INFO - 127.0.0.1 - - [14/Jan/2026 17:54:07] "GET /.well-known/agent.json HTTP/1.1" 200 -
+[amazon_agent] ❌ INFO:werkzeug:127.0.0.1 - - [14/Jan/2026 17:54:07] "GET /.well-known/agent.json HTTP/1.1" 200 -
+[payment_agent] 📩 [AlipayA2AServer] Received task: 'health check'
+[payment_agent] ✅ [AlipayA2AServer] Health check request - returning healthy status
+[payment_agent] 2026-01-14 17:54:07,493 - werkzeug - INFO - 127.0.0.1 - - [14/Jan/2026 17:54:07] "POST /tasks/send HTTP/1.1" 200 -
+[amazon_agent] ❌ INFO:werkzeug:127.0.0.1 - - [14/Jan/2026 17:54:07] "POST /tasks/send HTTP/1.1" 200 -
+[user_agent] ❌ INFO:werkzeug:127.0.0.1 - - [14/Jan/2026 17:54:07] "POST /tasks/send HTTP/1.1" 200 -
+
+📊 系统状态总览:
+🏗️ 架构特点:
+   • 纯A2A协议通信 - 无本地降级
+   • 真实AI Agent回复 - 无预设回复
+   • 工作流纯协调逻辑 - 不包含业务逻辑
+   • Agent间直接通信 - 支持协作
+
+🔄 工作流程:
+   1️⃣ 用户购买意图输入 → User Agent自主分析搜索
+   2️⃣ 用户选择商品 → User Agent判断 → Payment Agent创建订单
+   3️⃣ 用户确认支付 → Payment Agent自主验证支付状态
+   4️⃣ 支付成功 → Amazon Agent自主收集地址信息
+   5️⃣ Amazon Agent自主执行一键支付完成订单
+
+🤖 Agent协作:
+   • User Agent: 意图理解、商品搜索、购买决策
+   • Payment Agent: 订单创建、支付验证、状态查询
+   • Amazon Agent: 地址收集、一键支付、订单处理
+   • 所有回复由真实AI自主生成
+
+🔧 系统特性:
+   • 自动启动Agent服务器
+   • 固定工作流状态管理
+   • 纯A2A协议架构
+   • 真实AI Agent响应
+   • Agent间协作通信
+   • 多用户多会话支持
+
+🌐 访问地址: http://localhost:8000
+📡 主要API:
+   • POST /api/chat - 聊天接口（纯A2A模式）
+   • GET /api/health - A2A服务健康检查
+   • GET /api/status - 详细状态（含A2A状态）
+   • POST /api/agents/start - 启动Agent服务器
+   • POST /api/agents/stop - 停止Agent服务器
+
+💡 使用示例:
+   curl -X POST http://localhost:8000/api/chat \
+        -H 'Content-Type: application/json' \
+        -d '{"message":"我想买iPhone 15","user_id":"user123"}'
+
+🎯 关键特点:
+   • 所有回复由真实AI Agent生成
+   • 工作流仅做状态管理和Agent调度
+   • 支持Agent间直接通信协作
+   • 无任何预设回复或本地降级
+
+================================================================================
+ * Serving Flask app 'appProduction'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://192.168.0.186:8000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [14/Jan/2026 17:54:13] "GET /api/health HTTP/1.1" 200 -

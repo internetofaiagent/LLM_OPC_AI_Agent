@@ -1,0 +1,14 @@
+
+> nova-ai-react@0.0.0 dev /Users/zhihuili/Desktop/codes/Internet-of-LLM-AI-Agents/frontEnd
+> vite
+
+5:51:09 PM [vite] (client) Re-optimizing dependencies because vite config has changed
+Port 3000 is in use, trying another one...
+
+  VITE v6.3.5  ready in 951 ms
+
+  ➜  Local:   http://localhost:3001/
+  ➜  Network: http://192.168.0.186:3001/
+Browserslist: browsers data (caniuse-lite) is 8 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme

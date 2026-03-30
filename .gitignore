@@ -1,0 +1,6 @@
+frontEnd/
+node_modules/
+dist/
+.DS_Store
+venv/
+__pycache__/

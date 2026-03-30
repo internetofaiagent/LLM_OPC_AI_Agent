@@ -1,0 +1,63 @@
+{
+  "test_summary": {
+    "total_tests": 7,
+    "passed_tests": 5,
+    "failed_tests": 2,
+    "pass_rate": 71.42857142857143,
+    "test_time": "2026-01-14T13:20:00.048540"
+  },
+  "test_results": [
+    {
+      "test_name": "支付宝到微信支付转换",
+      "success": true,
+      "result": {
+        "success": true,
+        "order_id": "TEST_ORDER_001",
+        "transaction_details": {
+          "order_id": "TEST_ORDER_001",
+          "transaction_id": "TX_TEST_ORDER_001",
+          "payer_info": {
+            "user_id": "user_TEST_ORD",
+            "user_type": "user",
+            "payment_method": "alipay",
+            "account_info": {
+              "alipay_user_id": "2088TEST_ORDER",
+              "alipay_account": "userTEST_O@example.com",
+              "real_name": "张三",
+              "verification_status": "verified"
+            },
+            "name": null,
+            "email": null
+          },
+          "payee_info": {
+            "merchant_id": "merchant_TEST_ORD",
+            "merchant_type": "merchant",
+            "payment_method": "wechat_pay",
+            "account_info": {
+              "wechat_mchid": "mch_TEST_ORDER",
+              "store_name": "测试商店",
+              "verification_status": "verified"
+            },
+            "name": null,
+            "business_name": null
+          },
+          "amount_info": {
+            "original_amount": 100.0,
+            "original_currency": "USD",
+            "settled_amount": 726.0,
+            "settled_currency": "CNY",
+            "exchange_rate": 7.26,
+            "fee_amount": 1.0,
+            "fee_currency": "CNY"
+          },
+          "transaction_time": "2026-01-14T13:20:00.036622",
+          "status": "completed",
+          "blockchain_transactions": [],
+          "metadata": {
+            "product_name": "测试商品",
+            "quantity": 1
+          }
+        },
+        "conversion_info": {
+          "needs_conversion": true,
+          "user_payment": 

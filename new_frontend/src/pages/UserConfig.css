@@ -1,0 +1,452 @@
+.user-config-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* 顶部导航栏 - 与 HomePage 样式一致 */
+.top-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: white;
+  border-bottom: 1px solid #e8e8e8;
+  position: relative;
+}
+
+.back-button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  flex-shrink: 0;
+}
+
+.back-button:hover {
+  opacity: 0.7;
+}
+
+.nav-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 30px;
+  padding: 3px 10px;
+  width: auto;
+  max-width: 200px;
+  min-width: fit-content;
+}
+
+.nav-links button {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: normal;
+  color: #666666;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: all 0.2s;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nav-links button:hover {
+  color: #0066ff;
+}
+
+.nav-links button.active {
+  background-color: #dddddd;
+  color: #0066ff;
+  font-weight: 500;
+}
+
+.user-profile-config {
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.user-profile-config:hover {
+  opacity: 0.7;
+}
+
+/* 内容包装器 */
+.content-wrapper {
+  display: flex;
+  gap: 20px;
+  padding: 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* 左侧边栏 */
+.left-sidebar {
+  width: 280px;
+  flex-shrink: 0;
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.sidebar-header h2 {
+  font-size: 27px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.expand-button {
+  border: none;
+  background-color: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  background-color: transparent;
+  font-size: 14px;
+  outline: none;
+}
+
+.voice-search {
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.menu-section {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 23px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.menu-item {
+  width: 100%;
+  padding: 5px 16px;
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #000;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-family: inherit;
+}
+
+.menu-item:hover {
+  background-color: #f5f5f5;
+}
+
+.menu-item.active {
+  background-color: #e8e8e8;
+  color: #0066ff;
+}
+
+/* Agent Security & Privacy 页面样式 */
+.security-privacy-content {
+  width: 100%;
+}
+
+.privacy-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.privacy-description {
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+  font-weight: 500;
+}
+
+.privacy-list {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.privacy-level-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+}
+
+.privacy-level-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+}
+
+.privacy-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px 18px 48px;
+  border-bottom: 1px solid #e8e8e8;
+  transition: background-color 0.2s;
+}
+
+.privacy-item:last-child {
+  border-bottom: none;
+}
+
+.privacy-item:hover {
+  background-color: #f5f5f5;
+}
+
+.privacy-item-text {
+  font-size: 16px;
+  color: #333;
+}
+
+.privacy-icons {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Account Management 页面样式 */
+.account-management-content {
+  width: 100%;
+}
+
+.account-management-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.account-management-description {
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+  font-weight: 500;
+}
+
+.account-management-list {
+  background-color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.account-management-level-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+}
+
+.account-management-level-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+}
+
+.account-management-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px 18px 48px;
+  border-bottom: 1px solid #e8e8e8;
+  transition: background-color 0.2s;
+}
+
+.account-management-item:last-child {
+  border-bottom: none;
+}
+
+.account-management-item:hover {
+  background-color: #f5f5f5;
+}
+
+.account-management-item-text {
+  font-size: 16px;
+  color: #333;
+}
+
+.account-management-icons {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.account-management-buttons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.account-btn {
+  width: 100px;
+  padding: 8px 16px;
+  background-color: #efefef;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.account-btn:hover {
+  background-color: #c0c0c0;
+}
+
+.account-btn.delete-btn {
+  color: #ff0000;
+}
+
+.account-btn.delete-btn:hover {
+  background-color: #ffebee;
+}
+
+.check-icon {
+  flex-shrink: 0;
+}
+
+.arrow-icon {
+  flex-shrink: 0;
+}
+
+/* 主内容区域 */
+.user-config-main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+.content-header h1 {
+  display: none;
+}
+
+/* 用户信息卡片 */
+.card-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.user-info-card {
+  border: none;
+  border-radius: 20px;
+  padding: 30px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-info-content {
+  display: flex;
+  gap: 40px;
+}
+
+/* 用户头像 */
+.user-avatar {
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.user-avatar img {
+  width: 178px;
+  height: 604px;
+  object-fit: cover;
+  border: none;
+  border-radius: 8px;
+}
+
+.avatar-size {
+  display: none;
+}
+
+/* 用户详细信息 */
+.user-details {
+  flex: 1;
+}
+
+.info-section {
+  margin-bottom: 20px;
+}
+
+.section-heading {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0066ff;
+  margin-bottom: 15px;
+}
+
+.info-item {
+  display: flex;
+  margin-bottom: 6px;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.info-label {
+  font-weight: bold;
+  color: #333;
+  margin-right: 8px;
+}
+
+.info-value {
+  color: #666;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  .left-sidebar {
+    width: 100%;
+  }
+
+  .user-info-content {
+    flex-direction: column;
+    align-items: center;
+  }
+}
