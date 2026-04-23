@@ -1,8 +1,10 @@
 .agents-page-container {
   min-height: 100vh;
+  height: 100vh;
   background-color: #ffffff;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
 }
 
 /* 顶部导航栏 - 与 HomePage 样式一致 */
@@ -72,11 +74,15 @@
 /* 主要内容区域 */
 .agents-main-content {
   flex: 1;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 16px 40px 8px;
   width: 100%;
   overflow-y: auto;
+}
+
+.agents-main-inner {
+  max-width: none;
+  width: 100%;
+  margin: 0 auto;
+  padding: 16px 24px 24px;
 }
 
 /* Agents 区域 */
@@ -102,7 +108,14 @@
 .agents-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
+  gap: 30px;
+}
+
+.opc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
 }
 
 /* Agent 卡片 */
@@ -204,11 +217,12 @@
 }
 
 .product-item img {
-  width: 50px;
-  height: 50px;
+  width: 80px;
+  height: 80px;
   object-fit: cover;
   border-radius: 6px;
   background-color: #e0e0e0;
+  margin: 5px 5px 10px 10px;
 }
 
 .product-info {
@@ -219,14 +233,14 @@
   font-size: 23px;
   font-weight: 700;
   color: #000;
-  margin: 0 0 6px 0;
+  margin: 0 5px 10px 10px;
 }
 
 .product-price {
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-bottom: 4px;
+  margin: 0 5px 10px 10px;
 }
 
 .price-current {
@@ -250,12 +264,13 @@
 .product-note {
   font-size: 17px;
   color: #666;
-  margin: 0;
+  margin: 5px 5px 10px 10px;
 }
 
 /* OPC 卡片样式 */
 .opc-card {
   background-color: #fafafa;
+  width: 100%;
   flex-direction: column;
 }
 
@@ -273,15 +288,17 @@
   flex-direction: column;
   align-items: center;
   gap: 4px;
+  margin: 10px 10px 0px 10px;
 }
 
 .opc-avatar {
   flex-shrink: 0;
-  width: 40px;
-  height: 40px;
+  width: 50px;
+  height: 50px;
   border-radius: 50%;
   overflow: hidden;
   background-color: #e0e0e0;
+  margin: 10px 10px 0px 10px;
 }
 
 .opc-avatar img {
@@ -299,20 +316,21 @@
 
 .opc-user-info {
   flex: 1;
+  margin: 10px 10px 0px 5px;
 }
 
 .opc-user-info strong {
   font-size: 20px;
   color: #000;
   display: block;
-  margin-bottom: 2px;
+  margin: 5px 5px 10px 5px;
 }
 
 .opc-user-info p {
   font-size: 20px;
   color: #000;
   line-height: 1.3;
-  margin: 0;
+  margin: 10px 5px 10px 5px;
 }
 
 .opc-service-item {
@@ -330,24 +348,26 @@
 
 .opc-icon {
   flex-shrink: 0;
-  width: 32px;
-  height: 32px;
+  width: 40px;
+  height: 40px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 18px;
   border-radius: 8px;
+  margin: 10px 10px 0px 10px;
 }
 
 .opc-service-info {
   flex: 1;
+  margin: 10px 10px 0px 10px;
 }
 
 .opc-service-info h4 {
   font-size: 23px;
   font-weight: 700;
   color: #000;
-  margin: 0 0 6px 0;
+  margin: 0px 10px 0px 10px;
 }
 
 .opc-meta {
@@ -362,17 +382,20 @@
   font-size: 20px;
   color: #ff9800;
   font-weight: 600;
+  margin: 10px 10px 0px 10px;
 }
 
 .opc-meta .orders {
   font-size: 20px;
   color: #000;
+  margin: 10px 10px 0px 10px;
 }
 
 .opc-meta .price {
   font-size: 20px;
   color: #000;
   font-weight: 600;
+  margin: 10px 10px 0px 10px;
 }
 
 /* 底部输入栏 - 与 ChatPage 一致 */
@@ -385,6 +408,9 @@
   background-color: #ffffff;
   gap: 16px;
   flex-shrink: 0;
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
 }
 
 .footer-left {
@@ -489,10 +515,18 @@
   .agents-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .opc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 768px) {
   .agents-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .opc-grid {
     grid-template-columns: 1fr;
   }
 

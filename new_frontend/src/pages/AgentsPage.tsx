@@ -19,7 +19,7 @@ const AgentsPage: React.FC<AgentsPageProps> = ({ onNavigateToHome, onNavigateToU
 
   const handleStart = async () => {
     if (!inputValue.trim()) {
-      alert('请输入您的需求');
+      alert('Please input your request.');
       return;
     }
 
@@ -84,10 +84,11 @@ const AgentsPage: React.FC<AgentsPageProps> = ({ onNavigateToHome, onNavigateToU
 
       {/* 主要内容区域 */}
       <main className="agents-main-content">
+        <div className="agents-main-inner">
         {/* E-commerce Agents 区域 */}
         <section className="agents-section">
           <h2 className="agents-section-title">E-commerce Agents <span className="arrow">›</span></h2>
-          <div className="agents-grid">
+          <div className="opc-grid">
             {/* Agent 1 */}
             <div className="agent-card">
               <div className="agent-header">
@@ -346,6 +347,7 @@ const AgentsPage: React.FC<AgentsPageProps> = ({ onNavigateToHome, onNavigateToU
             </div>
           </div>
         </section>
+        </div>
       </main>
 
       {/* 底部输入栏 - 与 ChatPage 一致 */}
